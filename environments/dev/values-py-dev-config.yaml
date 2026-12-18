@@ -32,6 +32,9 @@ clusterGroup:
     external-secrets-operator:
       operatorGroup: true
       targetNamespaces: []
+    # The hub CA policy puts Secret hub-ca here when external-secrets-operator exists.
+    external-secrets:
+      operatorGroup: false
     py-platform: {}
     apps-gitops: {}
     py-app: {}
