@@ -80,6 +80,10 @@ clusterGroup:
   managedClusterGroups:
     py-dev:
       name: py-dev-config
+      # Replaces the chart default, which excludes clusters labeled local-cluster=true.
+      clusterSelector:
+        matchLabels:
+          clusterGroup: py-dev-config
       acmlabels:
         - name: clusterGroup
           value: py-dev-config
